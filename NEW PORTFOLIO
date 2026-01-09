@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj V U | Portfolio</title>
+    <meta name="description" content="Portfolio of Manoj V U, a Mechanical Engineering student and UI/UX Designer.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header id="header">
+        <nav class="navbar container">
+            <a href="#" class="logo">Manoj<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+            <h3 class="greeting">Hello, I'm</h3>
+            <h1 class="name">Manoj V U</h1>
+            <h2 class="title">Mechanical Engineer & <span class="highlight">UI/UX Designer</span></h2>
+            <p class="description">
+                Bridging the gap between physical engineering and digital experiences.
+                Expertise in CAD, Automobile Engineering, and User Interface Design.
+            </p>
+            <div class="cta-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="resume.jpg" download="Manoj_VU_Resume.jpg" class="btn secondary-btn">Download Resume <i
+                        class="fas fa-download"></i></a>
+            </div>
+        </div>
+        <!-- Scroll Down Indicator -->
+        <a href="#about" class="scroll-down">
+            <i class="fas fa-chevron-down"></i>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I am a Mechanical Engineering student with a passion for innovation and design.
+                        I have developed expertise in <strong>CAD, UI/UX Design, and Automobile Engineering</strong>.
+                        My journey bridges the physical and digital worlds, allowing me to create smart systems,
+                        additive manufacturing solutions, and intuitive user interfaces.
+                    </p>
+                    <p>
+                        Experienced in smart systems and renewable energy applications, I am skilled at
+                        problem-solving and delivering sustainable engineering solutions while collaborating
+                        effectively in team environments.
+                    </p>
+                </div>
+                <!-- Optional: Add a profile image here if available or rely on CSS shapes -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Design & Engineering -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-drafting-compass"></i> Engineering & Design</h3>
+                    <div class="tags">
+                        <span>SOLIDWORKS</span>
+                        <span>CATIA</span>
+                        <span>AutoCAD</span>
+                        <span>Autodesk Inventor</span>
+                        <span>Figma</span>
+                        <span>UI/UX Design</span>
+                    </div>
+                </div>
+                <!-- Domain Knowledge -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-cogs"></i> Domains</h3>
+                    <div class="tags">
+                        <span>Research & Development</span>
+                        <span>Additive Manufacturing</span>
+                        <span>Problem Solving</span>
+                        <span>Smart Systems</span>
+                    </div>
+                </div>
+                <!-- Languages -->
+                <div class="skill-category">
+                    <h3><i class="fas fa-language"></i> Languages</h3>
+                    <div class="tags">
+                        <span>English</span>
+                        <span>Tamil</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- Job 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Aug 2025 - Sep 2025</div>
+                    <div class="timeline-content">
+                        <h3>UI/UX Intern</h3>
+                        <h4>zidio development, Bengaluru</h4>
+                        <p>Contributed to user interface design and user experience research.</p>
+                        <a href="images/zidio_certificate.jpg" target="_blank" class="certificate-link"><i
+                                class="fas fa-certificate"></i> View Certificate</a>
+                    </div>
+                </div>
+                <!-- Job 2 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Mar 2024</div>
+                    <div class="timeline-content">
+                        <h3>In-Plant Intern</h3>
+                        <h4>TNSTC Depot, Nagercoil</h4>
+                        <p>Gained hands-on experience in Assembly of Engine, Fuel Injection Systems, and Brakes.</p>
+                        <a href="images/tnstc_certificate.jpg" target="_blank" class="certificate-link"><i
+                                class="fas fa-certificate"></i> View Certificate</a>
+                    </div>
+                </div>
+                <!-- Job 3 -->
+                <div class="timeline-item">
+                    <div class="timeline-date">Mar 2023</div>
+                    <div class="timeline-content">
+                        <h3>Python Intern</h3>
+                        <h4>Wenexo Technologies, Nagercoil</h4>
+                        <p>Completed intensive training in Python programming.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section alt-bg">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Smart Parking Solutions</h3>
+                        <p>Developed a prototype to optimize urban parking using sensors and IoT technologies.</p>
+                        <div class="tags">
+                            <span>IoT</span>
+                            <span>Prototyping</span>
+                            <span>Smart Cities</span>
+                        </div>
+                        <button class="btn primary-btn view-project-btn" data-project="smart-parking"
+                            style="margin-top: 15px; font-size: 0.9rem; padding: 8px 16px;">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Additive Manufacturing Applications</h3>
+                        <p>Research on 3D-printed components for mechanical systems.</p>
+                        <div class="tags">
+                            <span>3D Printing</span>
+                            <span>Research</span>
+                            <span>Mechanics</span>
+                        </div>
+                        <button class="btn primary-btn view-project-btn" data-project="waam"
+                            style="margin-top: 15px; font-size: 0.9rem; padding: 8px 16px;">View Details</button>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>[Cu-Al-Mn] SMAs Alloys</h3>
+                        <p>Ongoing research and development on Shape Memory Alloys.</p>
+                        <div class="tags">
+                            <span>Material Science</span>
+                            <span>R&D</span>
+                            <span>Alloys</span>
+                        </div>
+                        <button class="btn primary-btn view-project-btn" data-project="cu-al-mn"
+                            style="margin-top: 15px; font-size: 0.9rem; padding: 8px 16px;">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="flex-row">
+                <div class="half-width">
+                    <h2 class="section-title">Education</h2>
+                    <ul class="education-list">
+                        <li>
+                            <strong>B.E. Mechanical Engineering</strong> (2022-2026)<br>
+                            Amrita College of Engineering and Technology, Nagercoil<br>
+                            CGPA: 7.5
+                        </li>
+                        <li>
+                            <strong>HSC</strong><br>
+                            Pearl Matriculation Hr. Sec. School, Nagercoil<br>
+                            62.5%
+                        </li>
+                    </ul>
+                </div>
+                <div class="half-width">
+                    <h2 class="section-title">Certifications</h2>
+                    <ul class="cert-list">
+                        <li>
+                            <strong>Certificate of Excellence in Mechanical Designing [SOLIDWORKS]</strong><br>
+                            CADPOINT
+                        </li>
+                        <li>
+                            <strong>Certificate of Excellence in Mechanical Designing [CATIA V5]</strong><br>
+                            CADPOINT - Mar 2025
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section footer-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="contact-text">
+                I'm currently looking for new opportunities. Whether you have a question or just want to say hi, I'll
+                try my best to get back to you!
+            </p>
+            <div class="contact-links">
+                <a href="mailto:manojvu20@gmail.com" class="contact-btn"><i class="fas fa-envelope"></i>
+                    manojvu20@gmail.com</a>
+                <a href="#" class="contact-btn"><i class="fas fa-phone"></i> +91 9361851825</a>
+                <a href="https://linkedin.com/in/Linkedin" target="_blank" class="contact-btn"><i
+                        class="fab fa-linkedin"></i> LinkedIn</a>
+            </div>
+            <div class="location">
+                <i class="fas fa-map-marker-alt"></i> Nagercoil, Kanyakumari
+            </div>
+        </div>
+        <footer>
+            <p>&copy; 2026 Manoj V U. Built with HTML, CSS & JS.</p>
+        </footer>
+    </section>
+
+    <!-- Project Modals -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modal-body">
+                <!-- Content will be injected dynamically or static here -->
+                <div id="smart-parking-content" class="project-detail-content">
+                    <h2>Smart Parking Solution</h2>
+                    <p class="project-tagline"><strong>Project Summary:</strong> An IoT-based project designed to
+                        optimize parking management in urban areas.</p>
+
+                    <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                    <p>
+                        The project focuses on developing an intelligent parking management system that monitors parking
+                        slot occupancy in real time.
+                        Sensors are placed in each parking slot to identify whether the slot is occupied or vacant. The
+                        collected data is transmitted
+                        to a centralized system and displayed on a mobile or web application, allowing users to check
+                        parking availability before
+                        entering the parking area. The system improves parking efficiency and enhances the overall user
+                        experience.
+                    </p>
+                    <p>
+                        This solution reduces traffic congestion, saves time and fuel, and supports smart city
+                        initiatives.
+                    </p>
+
+                    <h3><i class="fas fa-tasks"></i> What I Did in This Project</h3>
+                    <ul>
+                        <li>Designed the overall workflow and architecture of the smart parking system.</li>
+                        <li>Worked on the concept of sensor-based parking slot detection.</li>
+                        <li>Developed the logic for real-time parking status monitoring.</li>
+                        <li>Analyzed smart city use cases and practical implementation of the solution.</li>
+                        <li>Presented the project effectively in a hackathon and contributed to winning 2nd Prize in the
+                            Naan Mudhalvan Hackathon.</li>
+                    </ul>
+                </div>
+
+                <!-- WAAM Project Content -->
+                <div id="waam-content" class="project-detail-content" style="display: none;">
+                    <h2>WAAM (Wire Arc Additive Manufacturing)</h2>
+                    <p class="project-tagline"><strong>Project Summary:</strong> An advanced metal additive
+                        manufacturing process using electric arc and metal wire.</p>
+
+                    <h3><i class="fas fa-info-circle"></i> Project Overview</h3>
+                    <p>
+                        The WAAM project focuses on studying and implementing metal additive manufacturing using arc
+                        welding principles.
+                        In this process, a continuous metal wire is melted using an electric arc and deposited layer by
+                        layer to form a
+                        three-dimensional component. The project explores the working principle of WAAM, material
+                        behavior during deposition,
+                        process parameters, and its applications in industries such as aerospace, automotive, and heavy
+                        manufacturing.
+                        The aim is to understand how WAAM can be used for efficient and sustainable metal component
+                        fabrication.
+                    </p>
+
+                    <h3><i class="fas fa-tasks"></i> What I Did in This Project</h3>
+                    <ul>
+                        <li>Studied the working principle of Wire Arc Additive Manufacturing (WAAM).</li>
+                        <li>Analyzed the role of arc heat source and wire feed in layer-by-layer metal deposition.</li>
+                        <li>Reviewed different materials used in WAAM, such as aluminum and steel alloys.</li>
+                        <li>Examined key process parameters including current, voltage, travel speed, and wire feed
+                            rate.</li>
+                        <li>Compared WAAM with conventional manufacturing methods in terms of cost, material usage, and
+                            scalability.</li>
+                        <li>Documented industrial applications and advantages of WAAM technology.</li>
+                    </ul>
+                </div>
+
+                <!-- Cu-Al-Mn Project Content -->
+                <div id="cu-al-mn-content" class="project-detail-content" style="display: none;">
+                    <h2>[Cu-Al-Mn] SMAs Alloys Information</h2>
+                    <p class="project-tagline"><strong>Problem Definition:</strong> Experimental optimization of
+                        Cu–Al–Mn alloys requires costly and time-consuming trials. This project uses machine learning to
+                        predict optimized compositions from existing data.</p>
+
+                    <h3><i class="fas fa-bullseye"></i> Objectives of the Project</h3>
+                    <p>
+                        The objective is to develop an accurate machine learning model for optimizing Cu–Al–Mn alloy
+                        compositions.
+                        This includes collecting data from published research, preprocessing it, training multiple
+                        models (SVR, XGBoost, etc.),
+                        and identifying the best algorithm. The goal is to predict optimal Cu, Al, and Mn compositions
+                        for target transformation temperatures,
+                        offering a cost-effective alternative to experiments.
+                    </p>
+
+                    <h3><i class="fas fa-database"></i> Methodology & Models</h3>
+                    <ul>
+                        <li><strong>Dataset:</strong> Collected from peer-reviewed articles containing experimentally
+                            validated composition and transformation data.</li>
+                        <li><strong>Methodology:</strong> Data cleaning, normalization, multiple regression training
+                            with K-Fold cross-validation, and hyperparameter tuning via Grid Search.</li>
+                        <li><strong>Models Employed:</strong> Support Vector Regression, Polynomial Regression, Decision
+                            Tree, Random Forest, XGBoost, and AdaBoost.</li>
+                    </ul>
+
+                    <h3><i class="fas fa-tasks"></i> What I Did</h3>
+                    <ul>
+                        <li>Designed the methodology for data extraction and preprocessing.</li>
+                        <li>Implemented six different machine learning models to capture linear and non-linear
+                            relationships.</li>
+                        <li>Performed hyperparameter tuning to optimize model accuracy.</li>
+                        <li>Evaluated models to select the best performer for alloy composition prediction.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+project-detail-content h3 i {
+    color: var(--accent);
+    font-size: 1.1rem;
+}
+
+.project-detail-content p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.project-detail-content ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.project-detail-content ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+}
+
+.project-detail-content ul li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+}
+
+.project-tagline {
+    font-size: 1.1rem;
+    border-left: 3px solid var(--accent);
+    padding-left: 15px;
+    margin-bottom: 2rem;
+}
+document.addEventListener('DOMContentLoaded', () => {
+    // Mobile Navigation Toggle
+    const hamburger = document.querySelector('.hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    const links = document.querySelectorAll('.nav-links li');
+
+    hamburger.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+
+        // Icon animation toggle
+        const icon = hamburger.querySelector('i');
+        if (navLinks.classList.contains('active')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    });
+
+    // Close mobile menu when link is clicked
+    links.forEach(link => {
+        link.addEventListener('click', () => {
+            navLinks.classList.remove('active');
+            hamburger.querySelector('i').classList.remove('fa-times');
+            hamburger.querySelector('i').classList.add('fa-bars');
+        });
+    });
+
+    // Smooth Scrolling for Anchor Links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                // Offset for fixed header
+                const headerOffset = 70;
+                const elementPosition = target.getBoundingClientRect().top;
+                const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                window.scrollTo({
+                    top: offsetPosition,
+                    behavior: "smooth"
+                });
+            }
+        });
+    });
+
+    // Sticky Header Scroll Effect
+    const header = document.getElementById('header');
+    let lastScroll = 0;
+
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.pageYOffset;
+
+        if (currentScroll > 50) {
+            header.style.boxShadow = '0 10px 30px -10px rgba(0,0,0,0.5)';
+        } else {
+            header.style.boxShadow = 'none';
+        }
+    });
+
+    // Scroll Animations (Fade In Up)
+    const observerOptions = {
+        threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.style.opacity = '1';
+                entry.target.style.transform = 'translateY(0)';
+                observer.unobserve(entry.target);
+            }
+        });
+    }, observerOptions);
+
+    // Apply animation classes to elements
+    const animatedElements = document.querySelectorAll('.section-title, .about-text, .skill-category, .timeline-item, .project-card, .education-list, .cert-list');
+
+    animatedElements.forEach(el => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = 'opacity 0.6s ease-out, transform 0.6s ease-out';
+        observer.observe(el);
+    });
+
+    // Project Modal Logic
+    const modal = document.getElementById('project-modal');
+    const modalBody = document.getElementById('modal-body');
+    const closeModal = document.querySelector('.close-modal');
+    const viewProjectBtns = document.querySelectorAll('.view-project-btn');
+
+    // Open Modal
+    viewProjectBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const projectId = btn.getAttribute('data-project');
+
+            // Hide all contents first
+            document.querySelectorAll('.project-detail-content').forEach(content => {
+                content.style.display = 'none';
+            });
+
+            // Show selected content
+            const contentId = projectId + '-content';
+            const contentEl = document.getElementById(contentId);
+
+            if (contentEl) {
+                contentEl.style.display = 'block';
+                modal.style.display = 'flex';
+                // Small delay to allow display change before opacity transition
+                setTimeout(() => {
+                    modal.classList.add('active');
+                    document.body.style.overflow = 'hidden';
+                }, 10);
+            }
+        });
+    });
+
+    // Close Modal
+    function closeModalFunc() {
+        modal.classList.remove('active');
+        setTimeout(() => {
+            modal.style.display = 'none';
+            document.body.style.overflow = 'auto'; // Restore scrolling
+        }, 300); // Match transition duration
+    }
+
+    closeModal.addEventListener('click', closeModalFunc);
+
+    // Close clicking outside
+    window.addEventListener('click', (e) => {
+        if (e.target === modal) {
+            closeModalFunc();
+        }
+    });
+});
+:root {
+    --bg-color: #0a0a0a;
+    --bg-secondary: #111111;
+    --text-primary: #e0e0e0;
+    --text-secondary: #a0a0a0;
+    --accent: #64ffda;
+    --accent-hover: #4cd6b3;
+    --white: #ffffff;
+    --nav-height: 70px;
+    --transition: all 0.3s ease;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transition);
+}
+
+ul {
+    list-style: none;
+}
+
+/* Utilities */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.alt-bg {
+    background-color: var(--bg-secondary);
+}
+
+.section-title {
+    font-family: var(--font-heading);
+    font-size: 2.2rem;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+    color: var(--white);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 4px;
+    background-color: var(--accent);
+    bottom: -10px;
+    left: 0;
+    border-radius: 2px;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 5px;
+    font-weight: 500;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    border: 1px solid transparent;
+}
+
+.primary-btn {
+    background-color: transparent;
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.primary-btn:hover {
+    background-color: rgba(100, 255, 218, 0.1);
+}
+
+.secondary-btn {
+    background-color: var(--text-secondary);
+    /* Fallback */
+    background: transparent;
+    color: var(--text-primary);
+    border: 1px solid var(--text-secondary);
+    margin-left: 10px;
+}
+
+.secondary-btn:hover {
+    border-color: var(--text-primary);
+}
+
+/* Header & Nav */
+header {
+    height: var(--nav-height);
+    background-color: rgba(10, 10, 10, 0.85);
+    backdrop-filter: blur(10px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.navbar {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+.hamburger {
+    display: none;
+    cursor: pointer;
+    font-size: 1.5rem;
+    color: var(--white);
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: var(--nav-height);
+    text-align: left;
+    position: relative;
+}
+
+.hero-content {
+    width: 100%;
+}
+
+.greeting {
+    color: var(--accent);
+    font-family: var(--font-heading);
+    font-weight: 400;
+    margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 4rem;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 1rem;
+    line-height: 1.1;
+}
+
+.hero-content .title {
+    font-size: 2.5rem;
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.hero-content .title .highlight {
+    color: var(--text-primary);
+}
+
+.description {
+    max-width: 600px;
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: 2.5rem;
+}
+
+.scroll-down {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--text-secondary);
+    font-size: 1.5rem;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    20%,
+    50%,
+    80%,
+    100% {
+        transform: translateY(0) translateX(-50%);
+    }
+
+    40% {
+        transform: translateY(-10px) translateX(-50%);
+    }
+
+    60% {
+        transform: translateY(-5px) translateX(-50%);
+    }
+}
+
+/* About Section */
+.about-content {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-text p {
+    margin-bottom: 1.5rem;
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+}
+
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.skill-category {
+    background: var(--bg-color);
+    padding: 30px;
+    border-radius: 8px;
+    transition: var(--transition);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.skill-category:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+.skill-category h3 {
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.skill-category h3 i {
+    color: var(--accent);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags span {
+    font-size: 0.9rem;
+    background: rgba(100, 255, 218, 0.1);
+    color: var(--accent);
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* Experience - Timeline */
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    /* Center timeline */
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 40px;
+    margin-bottom: 50px;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -4px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: var(--accent);
+    border-radius: 50%;
+}
+
+.timeline-date {
+    font-size: 0.9rem;
+    color: var(--accent);
+    margin-bottom: 5px;
+    font-family: var(--font-heading);
+}
+
+.timeline-content h3 {
+    color: var(--white);
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+.timeline-content h4 {
+    color: var(--text-secondary);
+    font-weight: 400;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    font-style: italic;
+}
+
+.timeline-content p {
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+}
+
+.certificate-link {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: var(--accent);
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.certificate-link:hover {
+    text-decoration: underline;
+}
+
+/* Projects */
+
+/* ... (existing styles) ... */
+
+/* Modal Styles */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+    z-index: 2000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.modal-overlay.active {
+    display: flex;
+    opacity: 1;
+}
+
+.modal-content {
+    background-color: var(--bg-secondary);
+    width: 90%;
+    max-width: 800px;
+    max-height: 90vh;
+    padding: 40px;
+    border-radius: 10px;
+    position: relative;
+    overflow-y: auto;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    transform: translateY(20px);
+    transition: transform 0.3s ease;
+}
+
+.modal-overlay.active .modal-content {
+    transform: translateY(0);
+}
+
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    font-size: 2rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.close-modal:hover {
+    color: var(--accent);
+}
+
+/* Modal Internal Typography */
+.project-detail-content h2 {
+    color: var(--accent);
+    font-family: var(--font-heading);
+    margin-bottom: 1rem;
+    font-size: 2rem;
+}
+
+.project-detail-content h3 {
+    color: var(--white);
+    font-family: var(--font-heading);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.project-detail-content h3 i {
+    color: var(--accent);
+    font-size: 1.1rem;
+}
+
+.project-detail-content p {
+    color: var(--text-secondary);
+    margin-bottom: 1rem;
+    line-height: 1.7;
+}
+
+.project-detail-content ul {
+    list-style: none;
+    padding-left: 10px;
+}
+
+.project-detail-content ul li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 10px;
+    color: var(--text-secondary);
+}
+
+.project-detail-content ul li::before {
+    content: '▹';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+}
+
+.project-tagline {
+    font-size: 1.1rem;
+    border-left: 3px solid var(--accent);
+    padding-left: 15px;
+    margin-bottom: 2rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background-color: var(--bg-secondary);
+    padding: 30px;
+    border-radius: 10px;
+    transition: var(--transition);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px -15px rgba(0, 0, 0, 0.5);
+}
+
+.project-info h3 {
+    color: var(--white);
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+    font-family: var(--font-heading);
+}
+
+.project-info p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+/* Education & Certs */
+.flex-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.half-width {
+    flex: 1;
+    min-width: 300px;
+}
+
+.education-list li,
+.cert-list li {
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+}
+
+.education-list strong,
+.cert-list strong {
+    display: block;
+    color: var(--white);
+    margin-bottom: 5px;
+    font-size: 1.1rem;
+}
+
+/* Contact & Footer */
+.footer-section {
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.contact-text {
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    color: var(--text-secondary);
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--white);
+    font-size: 1.1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 15px 25px;
+    border-radius: 5px;
+}
+
+.contact-btn:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+}
+
+.location {
+    color: var(--text-secondary);
+    margin-bottom: 60px;
+}
+
+footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding-top: 20px;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .hero-content .title {
+        font-size: 1.8rem;
+    }
+
+    .nav-links {
+        position: fixed;
+        right: 0;
+        top: 0;
+        height: 100vh;
+        background-color: var(--bg-secondary);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 70%;
+        transform: translateX(100%);
+        transition: transform 0.4s ease-in-out;
+        z-index: 999;
+        box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .nav-links.active {
+        transform: translateX(0);
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 1000;
+    }
+}
+git remote add origin https://github.com/YOUR_USERNAME/my-portfolio.git
+git branch -M main
+git push -u origin main
